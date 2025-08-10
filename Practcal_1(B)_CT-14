@@ -1,0 +1,23 @@
+<html>
+    <head><body style="background-color: beige;">
+        
+  
+        <title>ycce.in</title>
+        <h1 style="color:green" >Best College in Nagpur </h1>
+       
+    <p style="text-align: center;"><b>Yeshwantrao Chavan College of Engineering (YCCE) </b>
+        is a private, autonomous engineering college located in Nagpur, Maharashtra, India. It was established in 1984 by Datta Meghe. YCCE is affiliated to Rashtrasant Tukadoji Maharaj Nagpur University (RTMNU)</p>
+        
+    <a href="https://ycce.edu/">visit to YCCE website</a> <br>   
+    <img src="https://ycce.edu/wp-content/uploads/2023/10/about_ycce.jpg" height="250px" width="250px"><br> 
+    <p>Branches</p>
+<ol>
+    <li>Computer technology</li>
+    <li>Information technology</li>
+    <li>Computer science engineering</li>
+    <li>AIML</li>
+    <li>AIDS</li>
+</ol>
+</body>
+    </head>
+    </html>
