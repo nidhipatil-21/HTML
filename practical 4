@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Information</title>
+    <style>
+        body {
+            background-color: #f0f8ff;  /* light blue */
+            font-family: 'Trebuchet MS', Arial, sans-serif;
+            padding: 20px;
+        }
+        h1 {
+            color: #004466;
+            text-align: center;
+            background-color: #e6f7ff;
+            padding: 10px;
+            border-radius: 8px;
+        }
+        .student {
+            border: 2px solid #004466;
+            padding: 15px;
+            margin: 15px auto;
+            background-color: #ffffff;
+            width: 60%;
+            border-radius: 10px;
+            box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+        }
+        h3 {
+            margin: 0;
+            color: #00334d;
+        }
+        p {
+            margin: 4px 0;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Information Records</h1>
+    <script>
+        var student1 = {
+            "name":"Nidhi Patil",
+            "regno":"2201",
+            "course":"Computer Science and Engineering",
+            "marks":"92"
+        };
+        document.write("<div class='student'>");
+        document.write("<h3>Student Name: " + student1.name + "</h3>");
+        document.write("<p>Registration No: " + student1.regno + "</p>");
+        document.write("<p>Course: " + student1.course + "</p>");
+        document.write("<p>Marks: " + student1.marks + "</p>");
+        document.write("</div>");
+
+        var student2 = {
+            "name":"Aditi Patil",
+            "regno":"2202",
+            "course":"Information Technology",
+            "marks":"89"
+        };
+        document.write("<div class='student'>");
+        document.write("<h3>Student Name: " + student2.name + "</h3>");
+        document.write("<p>Registration No: " + student2.regno + "</p>");
+        document.write("<p>Course: " + student2.course + "</p>");
+        document.write("<p>Marks: " + student2.marks + "</p>");
+        document.write("</div>");
+
+        var student3 = {
+            "name":"Priya Verma",
+            "regno":"2203",
+            "course":"Artificial Intelligence",
+            "marks":"95"
+        };
+        document.write("<div class='student'>");
+        document.write("<h3>Student Name: " + student3.name + "</h3>");
+        document.write("<p>Registration No: " + student3.regno + "</p>");
+        document.write("<p>Course: " + student3.course + "</p>");
+        document.write("<p>Marks: " + student3.marks + "</p>");
+        document.write("</div>");
+    </script>
+</body>
+</html>
